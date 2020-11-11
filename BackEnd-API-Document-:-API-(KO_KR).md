@@ -1,6 +1,6 @@
 <h1 align="center">
-  <img src="logo.png" alt="panopt-logo" width="240">
-  <p>2020-2 세종대학교 창의학기제<br/>panopt<br/>서버 API 명세서</p>
+  <img align="center" src="logo.png" alt="panopt-logo" width="240">
+  <p align="center" >2020-2 세종대학교 창의학기제<br/>panopt<br/>서버 API 명세서</p>
 </h1>
 
 <h1 align="center">Basics</h1>
