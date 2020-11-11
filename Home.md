@@ -1,1 +1,1 @@
-Welcome to the panopt-server wiki!
+[BackEnd API Document : API(KO_KR)](https://github.com/develop-squad/panopt-server/wiki/BackEnd-API-Document-:-API-(KO_KR))
