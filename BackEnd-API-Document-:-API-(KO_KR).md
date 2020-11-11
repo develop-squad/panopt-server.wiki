@@ -1,8 +1,8 @@
-<h1 align="center">
+<div align="center">
   <img align="center" src="logo.png" alt="panopt-logo" width="240">
   <br/>
-  서버 API 명세서
-</h1>
+  <h1>서버 API 명세서</h1>
+</div>
 
 <h1 align="center">Basics</h1>
 
@@ -12,6 +12,7 @@ PORT: 80
 
 ## RESPONSE FORMAT (JSON)  
 `{ code: RESPONSE_CODE }`  
+
 데이터 응답 포함 시 해당 필드 포함  
 메시지 응답 포함 시 `messages` 필드 포함  
 에러 발생 시 `error` 필드 포함  
@@ -23,6 +24,7 @@ PORT: 80
 
 ## RESPONSE_MESSAGE (JSON)  
 `{ type: MESSAGE_TYPE , title: ”제목”, message: ”메시지”, datetime: ”시각” }`  
+
 프로세스 정보 포함 시 `process` 필드 포함  
 패킷 정보 포함 시 `packet` 필드 포함  
 
@@ -97,6 +99,7 @@ X
 
 ## OUTPUT  
 RESPONSE FORMAT  
+
 메시지 존재 시, `messages` 필드 포함  
 
 ### OUTPUT SAMPLE  
